@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+passlib[bcrypt]
+python-jose[cryptography]
+mysql-connector-python  # Changed from sqlalchemy and mysqlclient
+python-dotenv
+pandas
+langchain_openai
+langchain-experimental 
+tabulate
