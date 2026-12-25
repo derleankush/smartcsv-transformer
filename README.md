@@ -1,5 +1,7 @@
 # SmartCSV Transformer
 
+**Live demo:** [smartcsv.ankushderle.com](https://smartcsv.ankushderle.com) (sign in with any email and password; the assistant uses simple rules, not AI)
+
 Clean, reshape and explore CSV files in the browser, or describe the change in plain English and let an AI agent do it.
 
 ## Features
