@@ -31,6 +31,14 @@ cp .env.example .env.local
 npm run dev
 ```
 
+## Demo build
+
+Runs in the browser with sample data or simple rules, with no backend and no AI model:
+
+```bash
+cd frontend && npx vite build --mode demo
+```
+
 ## Known limitations
 
 This is a prototype. Do not expose the backend to the internet as it is:
@@ -39,4 +47,4 @@ This is a prototype. Do not expose the backend to the internet as it is:
 - Login returns a placeholder token, and the AI endpoint does not check it.
 - CORS allows every origin.
 
-Built in June 2025 and published to GitHub in December 2025. The interface was scaffolded with Google AI Studio.
+Built in June 2025 and published to GitHub in December 2026. The interface was scaffolded with Google AI Studio.
