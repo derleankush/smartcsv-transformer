@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAppContext } from '../contexts/AppContext';
 import Input from '../components/Input';
 import Button from '../components/Button';
+import { API_BASE_URL } from '../config';
 import { Icons, APP_NAME } from '../constants';
 
 const SignupPage: React.FC = () => {
@@ -30,7 +31,7 @@ const SignupPage: React.FC = () => {
     setIsLoading(true);
 
     try {
-      const response = await fetch('http://localhost:8000/signup', {
+      const response = await fetch(`${API_BASE_URL}/signup`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

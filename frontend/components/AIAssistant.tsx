@@ -3,6 +3,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import Papa from 'papaparse';
 import { AIMessage, CSVData, CSVRow } from '../types';
 import Button from './Button';
+import { API_BASE_URL } from '../config';
 import Input from './Input';
 import { Icons } from '../constants';
 import { useAppContext } from '../contexts/AppContext';
@@ -64,7 +65,7 @@ const AIAssistant: React.FC<AIAssistantProps> = ({ isDrawerOpen, onCloseDrawer }
     try {
       const csvString = Papa.unparse(state.csvData, { headers: state.headers });
       
-      const response = await fetch('http://localhost:8000/api/pandas-agent-transform', {
+      const response = await fetch(`${API_BASE_URL}/api/pandas-agent-transform`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ 
